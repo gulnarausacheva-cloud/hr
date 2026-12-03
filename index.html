@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TeamFit — управленческий пилот для собственников. Одна задача бизнеса, отчёт за два рабочих дня после интервью и проверка результата через 30 дней.">
+<title>TeamFit — Соединяем людей и компании</title>
+<link rel="stylesheet" href="style.css">
+<script src="brief.js" defer></script>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="#top" aria-label="TeamFit — на главную"><span class="mark" aria-hidden="true"></span>TeamFit</a>
+  <nav aria-label="Навигация"><a href="#process">Как проходит</a><a href="#situations">Когда обращаться</a></nav>
+  <a class="button outline" href="#brief">Подготовить бриф</a>
+</header>
+<main id="top">
+  <section class="hero wrap" aria-labelledby="headline">
+    <div>
+      <p class="eyebrow">Соединяем людей и компании</p>
+      <h1 id="headline">На кого можно<br>опереться в<br>сложной задаче?</h1>
+      <p class="intro">Помогаем собственнику понять, с чем руководитель справляется сам, где ему нужна поддержка и что в работе мешает результату. Одна задача бизнеса, одно или два действия и проверка через 30 дней.</p>
+      <div class="actions"><a class="button primary" href="#brief">Подготовить бриф</a><a class="quiet" href="#situations">Когда обращаться</a></div>
+    </div>
+    <aside class="stage" aria-label="Результат пилота">
+      <div class="sheet">
+        <p class="paper-label">TeamFit / результат оценки</p>
+        <h2>Отчёт на одной странице</h2>
+        <dl>
+          <div><dt>Наблюдения</dt><dd>Как руководитель действует в этой задаче и на каких фактах основан вывод.</dd></div>
+          <div><dt>Действия</dt><dd>Что поручить, какую поддержку дать и кто сделает следующий шаг.</dd></div>
+          <div><dt>Проверка</dt><dd>По какому рабочему показателю оценим результат через 30 дней.</dd></div>
+        </dl>
+      </div>
+    </aside>
+  </section>
+  <div class="band">
+    <div class="wrap milestones">
+      <div><strong>1 задача</strong><span>задаёт объём пилота</span></div>
+      <div><strong>2 рабочих дня</strong><span>от интервью до отчёта</span></div>
+      <div><strong>30 дней</strong><span>до проверки результата</span></div>
+    </div>
+  </div>
+  <section class="example section" id="situations">
+    <div class="wrap pair">
+      <div><p class="eyebrow">Когда обращаться</p><h2>Когда трудно принять решение о том, кто сейчас нужен компании</h2></div>
+      <dl class="report">
+        <div><dt>Работа снова буксует</dt><dd>Срываются сроки или отделы не могут договориться. Нужно понять, что руководитель может изменить сам, а где ему нужны другие полномочия, ресурсы или ваша поддержка.</dd></div>
+        <div><dt>Впереди новая задача</dt><dd>Вы планируете запуск направления, расширение команды или передачу нового участка работы. Хотите понять, что можно поручить руководителю уже сейчас и как поддержать его на старте.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="wrap section" id="process">
+    <p class="eyebrow">Как проходит пилот</p>
+    <h2>Едим слона по частям</h2>
+    <div class="process">
+      <article><h3>Выбираем задачу</h3><p>Определяем задачу, ожидаемый результат и полномочия руководителя. Согласуем показатель и фиксируем его исходное значение.</p></article>
+      <article><h3>Разбираем решения</h3><p>Руководитель выполняет короткое задание по вашей задаче. На интервью разбираем похожий эпизод из его опыта и сверяем доступные факты.</p></article>
+      <article><h3>Фиксируем действия</h3><p>В течение двух рабочих дней после интервью вы получаете одностраничный отчёт. Вместе выбираем одно или два действия, назначаем ответственных и сроки.</p></article>
+      <article><h3>Проверяем через месяц</h3><p>Через 30 дней после согласования действий проверяем, что внедрено и как изменился показатель.</p></article>
+    </div>
+  </section>
+  <section class="wrap section pair budget">
+    <div><p class="eyebrow">Стоимость пилота</p><h2>Фиксируем бюджет до старта</h2></div>
+    <div><p>Стоимость согласуем до запуска. В неё входят оценка одного руководителя по одной задаче, отчёт, встреча по выбору действий и контрольная встреча через 30 дней.</p><p>Вы ограничиваете расходы одной задачей и решаете, стоит ли расширять работу, после первой проверки результата.</p></div>
+  </section>
+  <section class="contact section" id="brief">
+    <div class="wrap pair">
+      <div><p class="eyebrow">Первый шаг</p><h2>Какое решение о руководителе вам предстоит принять?</h2><p>Заполните короткий бриф и перешлите его Гульнаре Усачевой или Светлане Беспаловой. На 20-минутном разговоре определим, что можно проверить в пилоте.</p><p class="muted">Бриф создаётся на этой странице. Отправка вручную.</p></div>
+      <form id="pilot-form">
+        <label for="company">Компания</label>
+        <input id="company" maxlength="160" placeholder="Название компании" required>
+        <label for="task">Какую задачу нужно решить?</label>
+        <textarea id="task" maxlength="1500" rows="3" placeholder="Опишите, что происходит и какое решение вам предстоит принять" required></textarea>
+        <label for="metric">Как это можно измерить? <span>(по желанию)</span></label>
+        <input id="metric" maxlength="250" placeholder="Результат, который уже отслеживаете">
+        <button class="button primary" type="submit">Собрать бриф</button>
+        <div id="result" hidden>
+          <label for="output">Бриф для TeamFit</label>
+          <textarea id="output" rows="6" readonly></textarea>
+          <div class="actions"><button type="button" class="button outline" id="copy">Скопировать</button><button type="button" class="button outline" id="download">Скачать TXT</button></div>
+        </div>
+        <p id="status" role="status"></p>
+        <noscript><p>Для сборки брифа включите JavaScript или передайте команде TeamFit название компании, задачу и рабочий показатель.</p></noscript>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>TeamFit</a><p>Гульнара Усачева и Светлана Беспалова</p></footer>
+</body>
+</html>
